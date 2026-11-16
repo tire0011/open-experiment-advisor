@@ -1,6 +1,6 @@
 {
-  "source": "https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/88f335f943f34bbf1fbba681719b2750f02340f7/scores.parquet",
-  "rows": 110208,
+  "source": "https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/eec0c45416749fabe2660b68bc7ef6134e026682/scores.parquet",
+  "rows": 110376,
   "series_tested": 1776,
   "window": 3,
   "minimum_change": 0.02,
@@ -11001,6 +11001,18 @@
     },
     {
       "model": "prelude",
+      "task": "heldout",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.01627,
+      "maximum_absolute_step_change": 0.05085
+    },
+    {
+      "model": "prelude",
       "task": "basic_skills_arithmetic_rc",
       "metric": "acc",
       "metric_filter": "none",
@@ -14828,6 +14840,30 @@
       "maximum_absolute_step_change": 0.04848
     },
     {
+      "model": "prelude",
+      "task": "deu_agieval_mc",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.0121,
+      "maximum_absolute_step_change": 0.07307
+    },
+    {
+      "model": "prelude",
+      "task": "deu_agieval_mc",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.0121,
+      "maximum_absolute_step_change": 0.07307
+    },
+    {
       "model": "prelude_anneal2t",
       "task": "deu_mbpp_code",
       "metric": "pass@1",
@@ -15632,30 +15668,6 @@
       "maximum_absolute_step_change": 0.07279
     },
     {
-      "model": "prelude",
-      "task": "deu_agieval_mc",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.01122,
-      "maximum_absolute_step_change": 0.07197
-    },
-    {
-      "model": "prelude",
-      "task": "deu_agieval_mc",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.01122,
-      "maximum_absolute_step_change": 0.07197
-    },
-    {
       "model": "prelude_anneal300b",
       "task": "deu_hellaswag_rc",
       "metric": "acc",
@@ -15846,30 +15858,6 @@
       "checkpoints": 107,
       "median_absolute_step_change": 0.01103,
       "maximum_absolute_step_change": 0.07721
-    },
-    {
-      "model": "prelude",
-      "task": "agieval_mc",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.01102,
-      "maximum_absolute_step_change": 0.08896
-    },
-    {
-      "model": "prelude",
-      "task": "agieval_mc",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.01102,
-      "maximum_absolute_step_change": 0.08896
     },
     {
       "model": "prelude_anneal300b",
@@ -16254,6 +16242,30 @@
       "checkpoints": 45,
       "median_absolute_step_change": 0.01058,
       "maximum_absolute_step_change": 0.02948
+    },
+    {
+      "model": "prelude",
+      "task": "agieval_mc",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.01057,
+      "maximum_absolute_step_change": 0.08977
+    },
+    {
+      "model": "prelude",
+      "task": "agieval_mc",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.01057,
+      "maximum_absolute_step_change": 0.08977
     },
     {
       "model": "prelude_anneal300b",
@@ -19088,6 +19100,18 @@
       "maximum_absolute_step_change": 0.03249
     },
     {
+      "model": "prelude_anneal2t",
+      "task": "heldout",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00787,
+      "maximum_absolute_step_change": 0.03595
+    },
+    {
       "model": "prelude_anneal300b",
       "task": "coqa_gen",
       "metric": "f1",
@@ -19146,6 +19170,30 @@
       "checkpoints": 107,
       "median_absolute_step_change": 0.00777,
       "maximum_absolute_step_change": 0.04145
+    },
+    {
+      "model": "prelude_anneal300b",
+      "task": "agieval_mc",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00777,
+      "maximum_absolute_step_change": 0.02229
+    },
+    {
+      "model": "prelude_anneal300b",
+      "task": "agieval_mc",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00777,
+      "maximum_absolute_step_change": 0.02229
     },
     {
       "model": "prelude",
@@ -20012,30 +20060,6 @@
       "maximum_absolute_step_change": 0.02658
     },
     {
-      "model": "prelude_anneal300b",
-      "task": "agieval_mc",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 16,
-      "median_absolute_step_change": 0.00657,
-      "maximum_absolute_step_change": 0.02224
-    },
-    {
-      "model": "prelude_anneal300b",
-      "task": "agieval_mc",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 16,
-      "median_absolute_step_change": 0.00657,
-      "maximum_absolute_step_change": 0.02224
-    },
-    {
       "model": "prelude_anneal2t",
       "task": "csqa_mc",
       "metric": "acc",
@@ -20154,6 +20178,18 @@
       "checkpoints": 16,
       "median_absolute_step_change": 0.00645,
       "maximum_absolute_step_change": 0.04516
+    },
+    {
+      "model": "prelude",
+      "task": "eng_base_main",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.00643,
+      "maximum_absolute_step_change": 0.13024
     },
     {
       "model": "prelude_anneal2t",
@@ -20252,30 +20288,6 @@
       "maximum_absolute_step_change": 0.0492
     },
     {
-      "model": "prelude_anneal2t",
-      "task": "deu_agieval_mc",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00637,
-      "maximum_absolute_step_change": 0.02807
-    },
-    {
-      "model": "prelude_anneal2t",
-      "task": "deu_agieval_mc",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00637,
-      "maximum_absolute_step_change": 0.02807
-    },
-    {
       "model": "prelude_anneal300b",
       "task": "minerva_math_intermediate_algebra_gen",
       "metric": "exact_match",
@@ -20334,18 +20346,6 @@
       "checkpoints": 16,
       "median_absolute_step_change": 0.00633,
       "maximum_absolute_step_change": 0.01917
-    },
-    {
-      "model": "prelude",
-      "task": "deu_base_main",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.00632,
-      "maximum_absolute_step_change": 0.09517
     },
     {
       "model": "prelude_anneal300b",
@@ -20464,32 +20464,8 @@
       "language": "eng",
       "task_formulation": null,
       "checkpoints": 45,
-      "median_absolute_step_change": 0.0062,
-      "maximum_absolute_step_change": 0.11121
-    },
-    {
-      "model": "prelude_anneal300b",
-      "task": "deu_agieval_mc",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 16,
-      "median_absolute_step_change": 0.00615,
-      "maximum_absolute_step_change": 0.01455
-    },
-    {
-      "model": "prelude_anneal300b",
-      "task": "deu_agieval_mc",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 16,
-      "median_absolute_step_change": 0.00615,
-      "maximum_absolute_step_change": 0.01455
+      "median_absolute_step_change": 0.00618,
+      "maximum_absolute_step_change": 0.11137
     },
     {
       "model": "prelude",
@@ -20613,6 +20589,18 @@
     },
     {
       "model": "prelude",
+      "task": "deu_base_main",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.00602,
+      "maximum_absolute_step_change": 0.09533
+    },
+    {
+      "model": "prelude",
       "task": "deu_minerva_math_precalculus_gen",
       "metric": "exact_match",
       "metric_filter": "none",
@@ -20706,18 +20694,6 @@
       "checkpoints": 16,
       "median_absolute_step_change": 0.00594,
       "maximum_absolute_step_change": 0.01597
-    },
-    {
-      "model": "prelude",
-      "task": "deu_base_main",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.00591,
-      "maximum_absolute_step_change": 0.09644
     },
     {
       "model": "prelude",
@@ -21188,6 +21164,18 @@
       "maximum_absolute_step_change": 0.03797
     },
     {
+      "model": "prelude",
+      "task": "deu_base_main",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 45,
+      "median_absolute_step_change": 0.00574,
+      "maximum_absolute_step_change": 0.0966
+    },
+    {
       "model": "prelude_anneal2t",
       "task": "basic_skills_arithmetic_rc",
       "metric": "acc",
@@ -21198,6 +21186,42 @@
       "checkpoints": 107,
       "median_absolute_step_change": 0.00573,
       "maximum_absolute_step_change": 0.03247
+    },
+    {
+      "model": "prelude_anneal300b",
+      "task": "heldout",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00571,
+      "maximum_absolute_step_change": 0.016
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "deu_agieval_mc",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00568,
+      "maximum_absolute_step_change": 0.02866
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "deu_agieval_mc",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00568,
+      "maximum_absolute_step_change": 0.02866
     },
     {
       "model": "prelude_anneal2t",
@@ -21438,6 +21462,30 @@
       "checkpoints": 16,
       "median_absolute_step_change": 0.0055,
       "maximum_absolute_step_change": 0.03303
+    },
+    {
+      "model": "prelude_anneal300b",
+      "task": "deu_agieval_mc",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00546,
+      "maximum_absolute_step_change": 0.01406
+    },
+    {
+      "model": "prelude_anneal300b",
+      "task": "deu_agieval_mc",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00546,
+      "maximum_absolute_step_change": 0.01406
     },
     {
       "model": "prelude_anneal2t",
@@ -21764,6 +21812,30 @@
       "maximum_absolute_step_change": 0.02525
     },
     {
+      "model": "prelude_anneal2t",
+      "task": "agieval_mc",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00503,
+      "maximum_absolute_step_change": 0.03047
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "agieval_mc",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00503,
+      "maximum_absolute_step_change": 0.03047
+    },
+    {
       "model": "prelude",
       "task": "deepmind_math_algebra__polynomial_roots_composed_gen",
       "metric": "exact_match",
@@ -21801,30 +21873,6 @@
     },
     {
       "model": "prelude_anneal2t",
-      "task": "agieval_mc",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00495,
-      "maximum_absolute_step_change": 0.02703
-    },
-    {
-      "model": "prelude_anneal2t",
-      "task": "agieval_mc",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00495,
-      "maximum_absolute_step_change": 0.02703
-    },
-    {
-      "model": "prelude_anneal2t",
       "task": "lambada_gen_olmes",
       "metric": "acc",
       "metric_filter": "none",
@@ -21846,18 +21894,6 @@
       "checkpoints": 107,
       "median_absolute_step_change": 0.00492,
       "maximum_absolute_step_change": 0.04184
-    },
-    {
-      "model": "prelude",
-      "task": "eng_base_main",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 45,
-      "median_absolute_step_change": 0.00491,
-      "maximum_absolute_step_change": 0.15644
     },
     {
       "model": "prelude_anneal300b",
@@ -22269,18 +22305,6 @@
     },
     {
       "model": "prelude_anneal300b",
-      "task": "eng_base_main",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 16,
-      "median_absolute_step_change": 0.00418,
-      "maximum_absolute_step_change": 0.01098
-    },
-    {
-      "model": "prelude_anneal300b",
       "task": "minerva_math_geometry_gen",
       "metric": "exact_match",
       "metric_filter": "none",
@@ -22338,6 +22362,18 @@
       "checkpoints": 107,
       "median_absolute_step_change": 0.00417,
       "maximum_absolute_step_change": 0.02055
+    },
+    {
+      "model": "prelude_anneal300b",
+      "task": "eng_base_main",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00411,
+      "maximum_absolute_step_change": 0.00979
     },
     {
       "model": "prelude_anneal2t",
@@ -22557,6 +22593,18 @@
     },
     {
       "model": "prelude_anneal300b",
+      "task": "eng_base_main",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 16,
+      "median_absolute_step_change": 0.00378,
+      "maximum_absolute_step_change": 0.00837
+    },
+    {
+      "model": "prelude_anneal300b",
       "task": "basic_skills_pattern_rc",
       "metric": "acc_norm",
       "metric_filter": "none",
@@ -22746,6 +22794,18 @@
       "checkpoints": 107,
       "median_absolute_step_change": 0.00323,
       "maximum_absolute_step_change": 0.01421
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "eng_base_main",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00318,
+      "maximum_absolute_step_change": 0.01351
     },
     {
       "model": "prelude_anneal2t",
@@ -22986,6 +23046,18 @@
       "checkpoints": 16,
       "median_absolute_step_change": 0.003,
       "maximum_absolute_step_change": 0.01502
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "eng_base_main",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "eng",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00298,
+      "maximum_absolute_step_change": 0.0142
     },
     {
       "model": "prelude_anneal300b",
@@ -23277,18 +23349,6 @@
     },
     {
       "model": "prelude_anneal2t",
-      "task": "eng_base_main",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.0029,
-      "maximum_absolute_step_change": 0.01445
-    },
-    {
-      "model": "prelude_anneal2t",
       "task": "basic_skills_common_knowledge_rc",
       "metric": "acc_norm",
       "metric_filter": "none",
@@ -23361,18 +23421,6 @@
     },
     {
       "model": "prelude_anneal2t",
-      "task": "deu_base_main",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00281,
-      "maximum_absolute_step_change": 0.01582
-    },
-    {
-      "model": "prelude_anneal2t",
       "task": "deu_glp_n_deklination_rc",
       "metric": "acc_norm",
       "metric_filter": "none",
@@ -23394,6 +23442,18 @@
       "checkpoints": 16,
       "median_absolute_step_change": 0.00278,
       "maximum_absolute_step_change": 0.01111
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "deu_base_main",
+      "metric": "acc",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00274,
+      "maximum_absolute_step_change": 0.01559
     },
     {
       "model": "prelude_anneal300b",
@@ -23444,18 +23504,6 @@
       "maximum_absolute_step_change": 0.01342
     },
     {
-      "model": "prelude_anneal2t",
-      "task": "deu_base_main",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00265,
-      "maximum_absolute_step_change": 0.01628
-    },
-    {
       "model": "prelude",
       "task": "deu_glp",
       "metric": "acc",
@@ -23466,6 +23514,18 @@
       "checkpoints": 45,
       "median_absolute_step_change": 0.00262,
       "maximum_absolute_step_change": 0.1314
+    },
+    {
+      "model": "prelude_anneal2t",
+      "task": "deu_base_main",
+      "metric": "acc_norm",
+      "metric_filter": "none",
+      "num_fewshot": null,
+      "language": "deu",
+      "task_formulation": null,
+      "checkpoints": 107,
+      "median_absolute_step_change": 0.00262,
+      "maximum_absolute_step_change": 0.01605
     },
     {
       "model": "prelude_anneal300b",
@@ -23601,15 +23661,15 @@
     },
     {
       "model": "prelude_anneal300b",
-      "task": "eng_base_main",
-      "metric": "acc_norm",
+      "task": "deu_base_main",
+      "metric": "acc",
       "metric_filter": "none",
       "num_fewshot": null,
-      "language": "eng",
+      "language": "deu",
       "task_formulation": null,
       "checkpoints": 16,
-      "median_absolute_step_change": 0.00232,
-      "maximum_absolute_step_change": 0.01424
+      "median_absolute_step_change": 0.0023,
+      "maximum_absolute_step_change": 0.01581
     },
     {
       "model": "prelude_anneal2t",
@@ -23626,38 +23686,14 @@
     {
       "model": "prelude_anneal300b",
       "task": "deu_base_main",
-      "metric": "acc",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "deu",
-      "task_formulation": null,
-      "checkpoints": 16,
-      "median_absolute_step_change": 0.00229,
-      "maximum_absolute_step_change": 0.0152
-    },
-    {
-      "model": "prelude_anneal2t",
-      "task": "eng_base_main",
-      "metric": "acc_norm",
-      "metric_filter": "none",
-      "num_fewshot": null,
-      "language": "eng",
-      "task_formulation": null,
-      "checkpoints": 107,
-      "median_absolute_step_change": 0.00219,
-      "maximum_absolute_step_change": 0.01255
-    },
-    {
-      "model": "prelude_anneal300b",
-      "task": "deu_base_main",
       "metric": "acc_norm",
       "metric_filter": "none",
       "num_fewshot": null,
       "language": "deu",
       "task_formulation": null,
       "checkpoints": 16,
-      "median_absolute_step_change": 0.00214,
-      "maximum_absolute_step_change": 0.0152
+      "median_absolute_step_change": 0.00215,
+      "maximum_absolute_step_change": 0.01581
     },
     {
       "model": "prelude",
@@ -24482,9 +24518,9 @@
       "from_step": 912000,
       "to_step": 936000,
       "change": 0.3682,
-      "matched_controls": 236,
-      "control_median_change": 0.00482,
-      "control_median_absolute_change": 0.01811,
+      "matched_controls": 237,
+      "control_median_change": 0.00517,
+      "control_median_absolute_change": 0.01815,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24594,9 +24630,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.40295,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24608,9 +24644,9 @@
       "from_step": 192000,
       "to_step": 216000,
       "change": 0.32775,
-      "matched_controls": 236,
-      "control_median_change": -0.00469,
-      "control_median_absolute_change": 0.01971,
+      "matched_controls": 237,
+      "control_median_change": -0.00489,
+      "control_median_absolute_change": 0.01969,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24623,7 +24659,7 @@
       "to_step": 216000,
       "change": 0.32775,
       "matched_controls": 237,
-      "control_median_change": -0.00448,
+      "control_median_change": -0.00466,
       "control_median_absolute_change": 0.01969,
       "task_config_changed": false,
       "eval_config_changed": false,
@@ -24650,23 +24686,9 @@
       "from_step": 1082400,
       "to_step": 1084800,
       "change": 0.33033,
-      "matched_controls": 236,
-      "control_median_change": 0.00178,
-      "control_median_absolute_change": 0.01117,
-      "task_config_changed": false,
-      "eval_config_changed": false,
-      "interpretation": "task-specific divergence; cause unknown"
-    },
-    {
-      "model": "prelude_anneal2t",
-      "task": "deu_glp_dass_das_mc",
-      "metric": "acc_norm",
-      "from_step": 1032000,
-      "to_step": 1034400,
-      "change": 0.32448,
-      "matched_controls": 236,
-      "control_median_change": 0.00077,
-      "control_median_absolute_change": 0.01189,
+      "matched_controls": 237,
+      "control_median_change": 0.00176,
+      "control_median_absolute_change": 0.01115,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24687,14 +24709,28 @@
     },
     {
       "model": "prelude_anneal2t",
+      "task": "deu_glp_dass_das_mc",
+      "metric": "acc_norm",
+      "from_step": 1032000,
+      "to_step": 1034400,
+      "change": 0.32448,
+      "matched_controls": 237,
+      "control_median_change": 0.00091,
+      "control_median_absolute_change": 0.01205,
+      "task_config_changed": false,
+      "eval_config_changed": false,
+      "interpretation": "task-specific divergence; cause unknown"
+    },
+    {
+      "model": "prelude_anneal2t",
       "task": "deu_glp_seit_seid_mc",
       "metric": "acc_norm",
       "from_step": 1092000,
       "to_step": 1094400,
       "change": -0.32117,
-      "matched_controls": 236,
-      "control_median_change": -0.0014,
-      "control_median_absolute_change": 0.01004,
+      "matched_controls": 237,
+      "control_median_change": -0.00153,
+      "control_median_absolute_change": 0.01,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24762,9 +24798,9 @@
       "from_step": 480000,
       "to_step": 504000,
       "change": 0.31387,
-      "matched_controls": 236,
-      "control_median_change": 0.00438,
-      "control_median_absolute_change": 0.01644,
+      "matched_controls": 237,
+      "control_median_change": 0.00422,
+      "control_median_absolute_change": 0.01628,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24818,9 +24854,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.36788,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24846,9 +24882,9 @@
       "from_step": 888000,
       "to_step": 912000,
       "change": -0.30126,
-      "matched_controls": 236,
+      "matched_controls": 237,
       "control_median_change": 0.0,
-      "control_median_absolute_change": 0.01641,
+      "control_median_absolute_change": 0.01653,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24918,7 +24954,7 @@
       "change": 0.29562,
       "matched_controls": 237,
       "control_median_change": 0.0,
-      "control_median_absolute_change": 0.0122,
+      "control_median_absolute_change": 0.01239,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24930,9 +24966,9 @@
       "from_step": 1015200,
       "to_step": 1017600,
       "change": 0.29562,
-      "matched_controls": 236,
+      "matched_controls": 237,
       "control_median_change": 0.0,
-      "control_median_absolute_change": 0.01203,
+      "control_median_absolute_change": 0.01205,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24958,9 +24994,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.36,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -24986,9 +25022,9 @@
       "from_step": 1010400,
       "to_step": 1012800,
       "change": 0.29129,
-      "matched_controls": 236,
+      "matched_controls": 237,
       "control_median_change": 0.0,
-      "control_median_absolute_change": 0.01579,
+      "control_median_absolute_change": 0.01601,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25003,20 +25039,6 @@
       "matched_controls": 6,
       "control_median_change": -0.00564,
       "control_median_absolute_change": 0.00702,
-      "task_config_changed": false,
-      "eval_config_changed": false,
-      "interpretation": "task-specific divergence; cause unknown"
-    },
-    {
-      "model": "prelude_anneal2t",
-      "task": "deu_glp_article_gender_mc",
-      "metric": "acc_norm",
-      "from_step": 1058400,
-      "to_step": 1060800,
-      "change": 0.29129,
-      "matched_controls": 236,
-      "control_median_change": 0.00156,
-      "control_median_absolute_change": 0.01173,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25042,9 +25064,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.35514,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25052,13 +25074,13 @@
     {
       "model": "prelude_anneal2t",
       "task": "deu_glp_article_gender_mc",
-      "metric": "acc",
+      "metric": "acc_norm",
       "from_step": 1058400,
       "to_step": 1060800,
       "change": 0.29129,
       "matched_controls": 237,
-      "control_median_change": 0.00295,
-      "control_median_absolute_change": 0.01181,
+      "control_median_change": 0.00172,
+      "control_median_absolute_change": 0.0117,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25093,6 +25115,20 @@
     },
     {
       "model": "prelude_anneal2t",
+      "task": "deu_glp_article_gender_mc",
+      "metric": "acc",
+      "from_step": 1058400,
+      "to_step": 1060800,
+      "change": 0.29129,
+      "matched_controls": 237,
+      "control_median_change": 0.00304,
+      "control_median_absolute_change": 0.01181,
+      "task_config_changed": false,
+      "eval_config_changed": false,
+      "interpretation": "task-specific divergence; cause unknown"
+    },
+    {
+      "model": "prelude_anneal2t",
       "task": "deu_glp_dass_das_mc",
       "metric": "acc",
       "from_step": 1029600,
@@ -25112,9 +25148,9 @@
       "from_step": 1029600,
       "to_step": 1032000,
       "change": -0.28614,
-      "matched_controls": 236,
+      "matched_controls": 237,
       "control_median_change": 0.0,
-      "control_median_absolute_change": 0.01288,
+      "control_median_absolute_change": 0.01278,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25154,9 +25190,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.34647,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25196,9 +25232,9 @@
       "from_step": 12000,
       "to_step": 24000,
       "change": 0.29,
-      "matched_controls": 236,
-      "control_median_change": 0.02038,
-      "control_median_absolute_change": 0.02937,
+      "matched_controls": 237,
+      "control_median_change": 0.02025,
+      "control_median_absolute_change": 0.02924,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25280,9 +25316,9 @@
       "from_step": 624000,
       "to_step": 648000,
       "change": 0.26316,
-      "matched_controls": 236,
-      "control_median_change": 0.0031,
-      "control_median_absolute_change": 0.01593,
+      "matched_controls": 237,
+      "control_median_change": 0.00307,
+      "control_median_absolute_change": 0.01572,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25336,9 +25372,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.32477,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25406,9 +25442,9 @@
       "from_step": 120000,
       "to_step": 144000,
       "change": 0.25547,
-      "matched_controls": 236,
-      "control_median_change": 0.00222,
-      "control_median_absolute_change": 0.01651,
+      "matched_controls": 237,
+      "control_median_change": 0.00289,
+      "control_median_absolute_change": 0.01628,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25476,9 +25512,9 @@
       "from_step": 2400,
       "to_step": 4800,
       "change": 0.25153,
-      "matched_controls": 236,
-      "control_median_change": 0.00374,
-      "control_median_absolute_change": 0.01991,
+      "matched_controls": 237,
+      "control_median_change": 0.00368,
+      "control_median_absolute_change": 0.01981,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25504,9 +25540,9 @@
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.31249,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25546,9 +25582,9 @@
       "from_step": 962400,
       "to_step": 964800,
       "change": 0.24561,
-      "matched_controls": 236,
+      "matched_controls": 237,
       "control_median_change": 0.0,
-      "control_median_absolute_change": 0.01233,
+      "control_median_absolute_change": 0.01227,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25583,28 +25619,14 @@
     },
     {
       "model": "prelude",
-      "task": "mmlu_pro_biology_mc",
-      "metric": "acc_norm",
-      "from_step": 168000,
-      "to_step": 192000,
-      "change": -0.23849,
-      "matched_controls": 236,
-      "control_median_change": 0.00614,
-      "control_median_absolute_change": 0.01459,
-      "task_config_changed": false,
-      "eval_config_changed": false,
-      "interpretation": "task-specific divergence; cause unknown"
-    },
-    {
-      "model": "prelude",
       "task": "arc_easy_mc",
       "metric": "acc_norm",
       "from_step": 24000,
       "to_step": 48000,
       "change": 0.31019,
-      "matched_controls": 236,
-      "control_median_change": 0.0657,
-      "control_median_absolute_change": 0.06727,
+      "matched_controls": 237,
+      "control_median_change": 0.0655,
+      "control_median_absolute_change": 0.0659,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25633,6 +25655,20 @@
       "matched_controls": 237,
       "control_median_change": 0.00585,
       "control_median_absolute_change": 0.01493,
+      "task_config_changed": false,
+      "eval_config_changed": false,
+      "interpretation": "task-specific divergence; cause unknown"
+    },
+    {
+      "model": "prelude",
+      "task": "mmlu_pro_biology_mc",
+      "metric": "acc_norm",
+      "from_step": 168000,
+      "to_step": 192000,
+      "change": -0.23849,
+      "matched_controls": 237,
+      "control_median_change": 0.00585,
+      "control_median_absolute_change": 0.01462,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25672,9 +25708,9 @@
       "from_step": 1063200,
       "to_step": 1065600,
       "change": 0.24088,
-      "matched_controls": 236,
-      "control_median_change": -0.00178,
-      "control_median_absolute_change": 0.01196,
+      "matched_controls": 237,
+      "control_median_change": -0.0018,
+      "control_median_absolute_change": 0.0118,
       "task_config_changed": false,
       "eval_config_changed": false,
       "interpretation": "task-specific divergence; cause unknown"
@@ -25733,12 +25769,12 @@
   ],
   "source_provenance": {
     "dataset": "openeurollm/prelude-base-eval-scores",
-    "dataset_sha": "88f335f943f34bbf1fbba681719b2750f02340f7",
-    "last_modified": "2026-11-09T14:42:16.000Z",
-    "source_url": "https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/88f335f943f34bbf1fbba681719b2750f02340f7/scores.parquet",
+    "dataset_sha": "eec0c45416749fabe2660b68bc7ef6134e026682",
+    "last_modified": "2026-11-14T08:05:04.000Z",
+    "source_url": "https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/eec0c45416749fabe2660b68bc7ef6134e026682/scores.parquet",
     "file": "scores.parquet",
-    "bytes": 880890,
-    "sha256": "d8d2f75aecd874ded2830dd02de7c8bcc4ace85243d846aa4952d132fa72bf5a",
-    "collected_at_utc": "2026-11-09T17:40:50.765938+00:00"
+    "bytes": 892253,
+    "sha256": "763d38524348fc0680acfa74ceba3d9203c1aef8fe8658f2f2b0b1bd8d18a69f",
+    "collected_at_utc": "2026-11-16T17:11:35.217772+00:00"
   }
 }
