@@ -1,10 +1,10 @@
 {
   "dataset": "openeurollm/prelude-base-eval-scores",
-  "dataset_sha": "eec0c45416749fabe2660b68bc7ef6134e026682",
-  "last_modified": "2026-11-14T08:05:04.000Z",
-  "source_url": "https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/eec0c45416749fabe2660b68bc7ef6134e026682/scores.parquet",
+  "dataset_sha": "21b86b573e035d4af9b971587dbfd88c11d4ab4d",
+  "last_modified": "2026-11-23T12:53:40.000Z",
+  "source_url": "https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/21b86b573e035d4af9b971587dbfd88c11d4ab4d/scores.parquet",
   "file": "scores.parquet",
-  "bytes": 892253,
-  "sha256": "763d38524348fc0680acfa74ceba3d9203c1aef8fe8658f2f2b0b1bd8d18a69f",
-  "collected_at_utc": "2026-11-16T17:11:35.217772+00:00"
+  "bytes": 904798,
+  "sha256": "484d9b3ff2a112f587c9c72a2c11518dc9ed41b46f9a23624ffd3105d9acf790",
+  "collected_at_utc": "2026-11-23T19:21:53.240890+00:00"
 }

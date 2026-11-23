@@ -1,6 +1,6 @@
 # Evaluation investigation report
 
-Source: [published scores.parquet](https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/eec0c45416749fabe2660b68bc7ef6134e026682/scores.parquet) (dataset commit eec0c45416749fabe2660b68bc7ef6134e026682, file SHA256 763d38524348fc0680acfa74ceba3d9203c1aef8fe8658f2f2b0b1bd8d18a69f)  
+Source: [published scores.parquet](https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/21b86b573e035d4af9b971587dbfd88c11d4ab4d/scores.parquet) (dataset commit 21b86b573e035d4af9b971587dbfd88c11d4ab4d, file SHA256 484d9b3ff2a112f587c9c72a2c11518dc9ed41b46f9a23624ffd3105d9acf790)  
 Comparable series: 1776  
 Recent-decline candidates: 29  
 Matched-control divergences (top 100): 10
