@@ -1,9 +1,9 @@
 # Evaluation investigation report
 
-Source: [published scores.parquet](https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/21b86b573e035d4af9b971587dbfd88c11d4ab4d/scores.parquet) (dataset commit 21b86b573e035d4af9b971587dbfd88c11d4ab4d, file SHA256 484d9b3ff2a112f587c9c72a2c11518dc9ed41b46f9a23624ffd3105d9acf790)  
-Comparable series: 1776  
-Recent-decline candidates: 29  
-Matched-control divergences (top 100): 10
+Source: [published scores.parquet](https://huggingface.co/datasets/openeurollm/prelude-base-eval-scores/resolve/4ed88631648f27e1d61bcadb5803adfe00b9e528/scores.parquet) (dataset commit 4ed88631648f27e1d61bcadb5803adfe00b9e528, file SHA256 1ceeeb32bbd89e0146ffded33cb6af52b442231fb65ed4e1dc8c91cce14d0c05)  
+Comparable series: 2368  
+Recent-decline candidates: 35  
+Matched-control divergences (top 100): 9
 Task filter: `coqa_gen`
 
 ## Task-specific checkpoint changes
@@ -19,7 +19,6 @@ Task filter: `coqa_gen`
 | prelude_anneal2t / coqa_gen / f1 | 967200 → 969600 | +0.2678 | +0.0043 | 7 | task: no, eval: no |
 | prelude_anneal2t / coqa_gen / f1 | 1065600 → 1067939 | -0.2621 | -0.0125 | 7 | task: no, eval: no |
 | prelude_anneal2t / coqa_gen / f1 | 1067939 → 1068000 | +0.2542 | +0.0098 | 7 | task: no, eval: no |
-| prelude_anneal2t / coqa_gen / f1 | 1089600 → 1092000 | -0.2344 | +0.0077 | 7 | task: no, eval: no |
 
 ## Investigation hypotheses (unverified)
 
